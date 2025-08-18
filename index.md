@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Free Submission Directories
-css: https://cdn.jsdelivr.net/npm/github-markdown-css/github-markdown.min.css
 ---
 
 <style>
@@ -15,17 +14,14 @@ body {
 
 <div class="markdown-body">
 
-<a href="https://github.com/nimaaksoy/free-dofollow-directories">
-  <img src="https://img.shields.io/badge/Submit%20a%20Site-181717?style=for-the-badge&logo=github" alt="Submit a Site">
-</a>
-<a href="https://github.com/nimaaksoy/free-dofollow-directories">
-  <img src="https://img.shields.io/badge/Edit%20on%20GitHub-blue?style=for-the-badge&logo=github" alt="Edit on GitHub">
-</a>
+[![Submit a Site](https://img.shields.io/badge/Submit%20a%20Site-181717?style=for-the-badge&logo=github)](https://github.com/nimaaksoy/free-dofollow-directories)
+[![Edit on GitHub](https://img.shields.io/badge/Edit%20on%20GitHub-blue?style=for-the-badge&logo=github)](https://github.com/nimaaksoy/free-dofollow-directories)
 
 {% capture raw_readme %}
   {% include_relative README.md %}
 {% endcapture %}
 {{ raw_readme | remove: '<!--start-github-only-->' | split: '<!--end-github-only-->' | last }}
 
-
 </div>
+
+
