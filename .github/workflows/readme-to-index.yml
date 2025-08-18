@@ -1,0 +1,31 @@
+name: Sync README to index.md
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Convert README.md to index.md with frontmatter
+        run: |
+          echo '---' > index.md
+          echo 'layout: default' >> index.md
+          echo 'title: Free Submission Directories' >> index.md
+          echo '---' >> index.md
+          echo '' >> index.md
+          cat README.md >> index.md
+
+      - name: Commit and push changes
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add index.md
+          git commit -m "Update index.md from README" || echo "No changes to commit"
+          git push
