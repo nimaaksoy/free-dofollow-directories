@@ -1,0 +1,13 @@
+title: Free Do-Follow Directories
+description: A curated list of free submission directories that give do follow backlinks.
+url: https://free-dofollow-directories.pages.dev
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+permalink: pretty
