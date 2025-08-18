@@ -15,10 +15,12 @@ body {
 <div class="markdown-body">
 
 
+
 {% capture readme_content %}
   {% include_relative README.md %}
 {% endcapture %}
 
-{{ readme_content | markdownify }}
+{{ readme_content | remove: '<!--start-github-only-->' | split: '<!--end-github-only-->' | first | markdownify }}
+
 
 </div>
