@@ -1,7 +1,5 @@
 ## Free Submission Directories with Do Follow Links
 
-[![Submit a Site](https://img.shields.io/badge/Submit%20a%20Site-Edit%20on%20GitHub-blue?logo=github)](https://github.com/nimaaksoy/free-dofollow-directories/edit/main/README.md)
-
 A community list of websites and directories where you can submit your site for free and get a do follow backlink. Everyone can contribute.
 
 <!--start-github-only-->
