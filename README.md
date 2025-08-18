@@ -1,4 +1,3 @@
-## Free Submission Directories with Do Follow Links
 
 A community list of websites and directories where you can submit your site for free and get a do follow backlink. Everyone can contribute.
 
