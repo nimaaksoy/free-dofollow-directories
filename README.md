@@ -23,6 +23,6 @@ If the section does not exist, create it using the same format.
 ## B
 | Name | Description | DR |
 |------|-------------|----|
-| [bestofweb.site](https://bestofweb.site){:target="_blank"} | Submitting one startup is free with AI form, reviewed fast | 29 |
+| [Bestofweb.site](https://bestofweb.site) | Submitting one startup is free with AI form, reviewed fast | 29 |
 
 
