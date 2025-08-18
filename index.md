@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Free Submission Directories
+css: https://cdn.jsdelivr.net/npm/github-markdown-css/github-markdown.min.css
 ---
 
 <style>
@@ -14,9 +15,6 @@ body {
 
 <div class="markdown-body">
 
-
-{% raw %}
 {% include_relative README.md %}
-{% endraw %}
 
 </div>
