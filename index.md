@@ -14,10 +14,7 @@ body {
 
 <div class="markdown-body">
 
-{% capture raw_readme %}
   {% include_relative README.md %}
-{% endcapture %}
-{{ raw_readme | remove: '<!--start-github-only-->' | split: '<!--end-github-only-->' | last }}
 
 
 </div>
