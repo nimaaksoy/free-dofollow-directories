@@ -1,6 +1,6 @@
 
 A community list of websites and directories where you can submit your site for free and get a do follow backlink. Everyone can contribute.
-### [Submit a New Site](https://github.com/nimaaksoy/free-dofollow-directories)
+
 <!--start-github-only-->
 ## Contribution Rules
 - Only sites that allow free submission  
@@ -13,8 +13,8 @@ A community list of websites and directories where you can submit your site for 
 ## How to Add
 Open a pull request that edits the correct letter section and adds one row to the table.  
 If the section does not exist, create it using the same format.  
-
 <!--end-github-only-->
+### [Submit a New Site](https://github.com/nimaaksoy/free-dofollow-directories)
 
 ---
 
