@@ -17,13 +17,13 @@ If the section does not exist, create it using the same format.
 ---
 
 ## A
-| Name | Description | DR |
-|------|-------------|----|
-
 
 ## B
-| Name | Description | DR |
-|------|-------------|----|
-| <a href="https://bestofweb.site" target="_blank">Bestofweb.site</a> | Submitting one startup is free with AI form, reviewed fast | 29 |
+- [Bestofweb.site](https://bestofweb.site)  
+  Submitting one startup is free with AI form, reviewed fast (DR 29)
 
-<!-- trigger -->
+## C
+
+## D
+
+## E
