@@ -22,6 +22,10 @@ body {
   <img src="https://img.shields.io/badge/Edit%20on%20GitHub-blue?style=for-the-badge&logo=github" alt="Edit on GitHub">
 </a>
 
-{% include_relative README.md %}
+{% capture raw_readme %}
+  {% include_relative README.md %}
+{% endcapture %}
+{{ raw_readme | remove: '<!--start-github-only-->' | split: '<!--end-github-only-->' | last }}
+
 
 </div>
