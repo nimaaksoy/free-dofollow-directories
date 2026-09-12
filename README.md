@@ -29,3 +29,8 @@ If the section does not exist, create it using the same format.
 ## D
 
 ## E
+
+## S
+
+- [SaaSCity](https://saascity.io)  
+  Gamified SaaS directory — every listing becomes a building on a live isometric city map (DR 64)
