@@ -29,3 +29,6 @@ If the section does not exist, create it using the same format.
 ## D
 
 ## E
+
+## R
+- [RankInPublic](https://rankinpublic.xyz/agents) (DR 55) — Free SaaS directory with badge/social dofollow and keyless Agent API.
